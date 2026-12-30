@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# What example.sh, sheet2ink and the label tools fetch or write
+sheet2ink/example/
+scan_cache/
+maps/
+reader-v2-labels*/
+reader-v2-dense-native-labels.tar
+*.pth
+*.zarr/

@@ -1,0 +1,46 @@
+name: Example
+
+# From nothing to an ink map: a small piece of a public segment, read on the processor alone.
+on:
+  push:
+    branches: [main]
+    paths: ["sheet2ink/**", "pyproject.toml", ".github/workflows/example.yml"]
+  schedule:
+    - cron: "17 4 3 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  small-piece:
+    name: A small piece of PHerc. 841
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: sheet2ink/requirements.txt
+      - run: python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pip install -r sheet2ink/requirements.txt
+      - name: Read the piece
+        run: SMALL=1 bash sheet2ink/example.sh --batch 1
+      - name: Look at the map
+        shell: python
+        run: |
+          import tifffile
+          front, back, mask = (tifffile.imread(f'sheet2ink/example/maps/small-piece/{name}.tif')
+                               for name in ('ink_front', 'ink_back', 'mask'))
+          strong = [float((ink[mask > 0] > 200).mean()) for ink in (front, back)]
+          print(f'{front.shape}, surely ink: front {strong[0]:.3f}, back {strong[1]:.3f}')
+          assert front.shape == back.shape == mask.shape == (1020, 1020)
+          assert (mask > 0).mean() > .9 and strong[0] > .01 and strong[0] > 2 * strong[1]

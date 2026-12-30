@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12"><rect width="760" height="640" fill="#fcfcfb"/>
+<text x="24" y="26" font-size="15" font-weight="600" fill="#0b0b0b">How far the ink label lies from its papyrus, 239 windows on 69 segments</text>
+<text x="24" y="46" fill="#52514e">Pixels of the 9 µm canvas. Hollow square: no shift, which is what resizing by shape assumes.</text>
+<text x="24" y="63" fill="#52514e">Black cross: the shift that the formula 10 − 10/r gives. Blue: the shift measured on the papyrus of the two scans.</text>
+<text x="42" y="94" font-weight="600" fill="#0b0b0b">PHerc. 139</text><text x="252" y="94" text-anchor="end" fill="#52514e">76 windows</text>
+<path d="M72.0 102V312M42 132.0H252" stroke="#e1e0d9" stroke-width="1" fill="none"/><text x="36" y="136.0" text-anchor="end" fill="#898781" font-size="11">0</text>
+<path d="M132.0 102V312M42 192.0H252" stroke="#e1e0d9" stroke-width="1" fill="none"/><text x="36" y="196.0" text-anchor="end" fill="#898781" font-size="11">4</text>
+<path d="M192.0 102V312M42 252.0H252" stroke="#e1e0d9" stroke-width="1" fill="none"/><text x="36" y="256.0" text-anchor="end" fill="#898781" font-size="11">8</text>
+<path d="M252.0 102V312M42 312.0H252" stroke="#e1e0d9" stroke-width="1" fill="none"/><text x="36" y="316.0" text-anchor="end" fill="#898781" font-size="11">12</text>
+<circle cx="162.0" cy="252.0" r="7.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="177.0" cy="252.0" r="8.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="207.0" cy="267.0" r="8.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="177.0" cy="237.0" r="12.8" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="177.0" cy="222.0" r="6.4" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="192.0" cy="237.0" r="5.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="192.0" cy="267.0" r="4.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="192.0" cy="252.0" r="11.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="222.0" cy="267.0" r="7.8" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="192.0" cy="282.0" r="4.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="177.0" cy="267.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="192.0" cy="222.0" r="5.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="162.0" cy="237.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="162.0" cy="267.0" r="5.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="222.0" cy="282.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="147.0" cy="267.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="207.0" cy="252.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<rect x="67.0" y="127.0" width="10" height="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/><path d="M175.5 243.4h16M183.5 235.4v16" stroke="#0b0b0b" stroke-width="2"/>
+<text x="282" y="94" font-weight="600" fill="#0b0b0b">PHerc. 500P2</text><text x="492" y="94" text-anchor="end" fill="#52514e">63 windows</text>
+<path d="M312.0 102V312M282 132.0H492" stroke="#e1e0d9" stroke-width="1" fill="none"/>
+<path d="M372.0 102V312M282 192.0H492" stroke="#e1e0d9" stroke-width="1" fill="none"/>
+<path d="M432.0 102V312M282 252.0H492" stroke="#e1e0d9" stroke-width="1" fill="none"/>
+<path d="M492.0 102V312M282 312.0H492" stroke="#e1e0d9" stroke-width="1" fill="none"/>
+<circle cx="432.0" cy="252.0" r="16.6" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="432.0" cy="237.0" r="13.6" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="417.0" cy="252.0" r="11.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="432.0" cy="222.0" r="4.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="417.0" cy="237.0" r="4.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="417.0" cy="222.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<rect x="307.0" y="127.0" width="10" height="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/><path d="M418.4 246.4h16M426.4 238.4v16" stroke="#0b0b0b" stroke-width="2"/>
+<text x="522" y="94" font-weight="600" fill="#0b0b0b">PHerc. 9B</text><text x="732" y="94" text-anchor="end" fill="#52514e">47 windows</text>
+<path d="M552.0 102V312M522 132.0H732" stroke="#e1e0d9" stroke-width="1" fill="none"/>
+<path d="M612.0 102V312M522 192.0H732" stroke="#e1e0d9" stroke-width="1" fill="none"/>
+<path d="M672.0 102V312M522 252.0H732" stroke="#e1e0d9" stroke-width="1" fill="none"/>
+<path d="M732.0 102V312M522 312.0H732" stroke="#e1e0d9" stroke-width="1" fill="none"/>
+<circle cx="657.0" cy="222.0" r="10.1" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="672.0" cy="207.0" r="8.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="642.0" cy="222.0" r="5.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="657.0" cy="237.0" r="5.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="672.0" cy="192.0" r="4.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="657.0" cy="207.0" r="7.8" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="642.0" cy="252.0" r="4.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="672.0" cy="222.0" r="8.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="672.0" cy="237.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="672.0" cy="177.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="642.0" cy="237.0" r="5.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="657.0" cy="252.0" r="4.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<rect x="547.0" y="127.0" width="10" height="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/><path d="M652.3 240.3h16M660.3 232.3v16" stroke="#0b0b0b" stroke-width="2"/>
+<text x="42" y="340" font-weight="600" fill="#0b0b0b">PHerc. 343P</text><text x="252" y="340" text-anchor="end" fill="#52514e">23 windows</text>
+<path d="M72.0 348V558M42 378.0H252" stroke="#e1e0d9" stroke-width="1" fill="none"/><text x="72.0" y="572" text-anchor="middle" fill="#898781" font-size="11">0</text><text x="36" y="382.0" text-anchor="end" fill="#898781" font-size="11">0</text>
+<path d="M132.0 348V558M42 438.0H252" stroke="#e1e0d9" stroke-width="1" fill="none"/><text x="132.0" y="572" text-anchor="middle" fill="#898781" font-size="11">4</text><text x="36" y="442.0" text-anchor="end" fill="#898781" font-size="11">4</text>
+<path d="M192.0 348V558M42 498.0H252" stroke="#e1e0d9" stroke-width="1" fill="none"/><text x="192.0" y="572" text-anchor="middle" fill="#898781" font-size="11">8</text><text x="36" y="502.0" text-anchor="end" fill="#898781" font-size="11">8</text>
+<path d="M252.0 348V558M42 558.0H252" stroke="#e1e0d9" stroke-width="1" fill="none"/><text x="252.0" y="572" text-anchor="middle" fill="#898781" font-size="11">12</text><text x="36" y="562.0" text-anchor="end" fill="#898781" font-size="11">12</text>
+<circle cx="162.0" cy="498.0" r="4.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="177.0" cy="483.0" r="9.1" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="162.0" cy="483.0" r="4.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="192.0" cy="513.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="192.0" cy="483.0" r="4.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="192.0" cy="498.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="177.0" cy="498.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="177.0" cy="468.0" r="6.4" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="162.0" cy="468.0" r="4.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<rect x="67.0" y="373.0" width="10" height="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/><path d="M175.5 489.6h16M183.5 481.6v16" stroke="#0b0b0b" stroke-width="2"/>
+<text x="282" y="340" font-weight="600" fill="#0b0b0b">PHerc. 814</text><text x="492" y="340" text-anchor="end" fill="#52514e">21 windows</text>
+<path d="M312.0 348V558M282 378.0H492" stroke="#e1e0d9" stroke-width="1" fill="none"/><text x="312.0" y="572" text-anchor="middle" fill="#898781" font-size="11">0</text>
+<path d="M372.0 348V558M282 438.0H492" stroke="#e1e0d9" stroke-width="1" fill="none"/><text x="372.0" y="572" text-anchor="middle" fill="#898781" font-size="11">4</text>
+<path d="M432.0 348V558M282 498.0H492" stroke="#e1e0d9" stroke-width="1" fill="none"/><text x="432.0" y="572" text-anchor="middle" fill="#898781" font-size="11">8</text>
+<path d="M492.0 348V558M282 558.0H492" stroke="#e1e0d9" stroke-width="1" fill="none"/><text x="492.0" y="572" text-anchor="middle" fill="#898781" font-size="11">12</text>
+<circle cx="387.0" cy="513.0" r="4.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="417.0" cy="498.0" r="4.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="402.0" cy="528.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="417.0" cy="483.0" r="5.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="447.0" cy="498.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="387.0" cy="528.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="402.0" cy="483.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="402.0" cy="513.0" r="4.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="417.0" cy="513.0" r="5.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="402.0" cy="498.0" r="4.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="432.0" cy="498.0" r="5.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<rect x="307.0" y="373.0" width="10" height="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/><path d="M415.4 489.5h16M423.4 481.5v16" stroke="#0b0b0b" stroke-width="2"/>
+<text x="522" y="340" font-weight="600" fill="#0b0b0b">PHerc. 841</text><text x="732" y="340" text-anchor="end" fill="#52514e">9 windows</text>
+<path d="M552.0 348V558M522 378.0H732" stroke="#e1e0d9" stroke-width="1" fill="none"/><text x="552.0" y="572" text-anchor="middle" fill="#898781" font-size="11">0</text>
+<path d="M612.0 348V558M522 438.0H732" stroke="#e1e0d9" stroke-width="1" fill="none"/><text x="612.0" y="572" text-anchor="middle" fill="#898781" font-size="11">4</text>
+<path d="M672.0 348V558M522 498.0H732" stroke="#e1e0d9" stroke-width="1" fill="none"/><text x="672.0" y="572" text-anchor="middle" fill="#898781" font-size="11">8</text>
+<path d="M732.0 348V558M522 558.0H732" stroke="#e1e0d9" stroke-width="1" fill="none"/><text x="732.0" y="572" text-anchor="middle" fill="#898781" font-size="11">12</text>
+<circle cx="657.0" cy="468.0" r="4.5" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="672.0" cy="468.0" r="6.4" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="672.0" cy="483.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="672.0" cy="438.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="642.0" cy="468.0" r="3.2" fill="#2a78d6" fill-opacity=".55" stroke="#fcfcfb" stroke-width="1"/>
+<rect x="547.0" y="373.0" width="10" height="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/><path d="M655.5 489.5h16M663.5 481.5v16" stroke="#0b0b0b" stroke-width="2"/>
+<text x="42" y="606" fill="#52514e">Across is horizontal, down is vertical, in px. Each disc is one whole-pixel shift; the larger the disc,</text><text x="42" y="623" fill="#52514e">the more windows gave it.</text></svg>

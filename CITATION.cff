@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: If you use these tools, please cite them as below, and cite the readers and data you use them with.
+type: software
+title: Apok 9 µm tools
+abstract: >-
+  Two tools for the Vesuvius Challenge's 9 µm scans of the Herculaneum papyri. sheet2ink goes from a mesh to an ink map
+  in one command, straight from the compressed scan. label_shift puts ink labels made from a finer scan back on their
+  papyrus and corrects the public training set reader-v2-labels.
+authors:
+  - name: Apok project
+version: 1.0.0
+date-released: "2026-12-30"
+license: MIT
+repository-code: https://github.com/LaBlueberryPie/Apok-9um-tools
+keywords:
+  - Vesuvius Challenge
+  - Herculaneum papyri
+  - ink detection
+  - computed tomography

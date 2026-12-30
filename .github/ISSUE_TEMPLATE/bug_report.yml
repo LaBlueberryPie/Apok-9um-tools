@@ -1,0 +1,28 @@
+name: Something does not work
+description: A command that fails, or a map or label that lies where it should not
+labels: [bug]
+body:
+  - type: textarea
+    id: command
+    attributes:
+      label: The command, and what it printed
+      description: The whole command and the whole message, as text.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+    validations:
+      required: true
+  - type: input
+    id: data
+    attributes:
+      label: Scan and segment
+      description: Their addresses in the open data, if they are public.
+  - type: input
+    id: machine
+    attributes:
+      label: System, Python, torch and graphics card
+      placeholder: Ubuntu 24.04, Python 3.12, torch 2.16, RTX 3090

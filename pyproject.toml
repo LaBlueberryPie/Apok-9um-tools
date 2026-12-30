@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apok-9um-tools"
+version = "1.0.0"
+description = "From a papyrus mesh to an ink map in one command, for the Vesuvius Challenge's 9 µm scans"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Apok project" }]
+keywords = ["Vesuvius Challenge", "Herculaneum papyri", "ink detection", "computed tomography", "OME-Zarr", "tifxyz"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Image Processing",
+]
+dynamic = ["dependencies"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+sheet2ink = "sheet2ink.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/LaBlueberryPie/Apok-9um-tools"
+Changelog = "https://github.com/LaBlueberryPie/Apok-9um-tools/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+packages = ["sheet2ink"]
+package-dir = { sheet2ink = "sheet2ink/sheet2ink" }
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["sheet2ink/requirements.txt"] }
+
+[tool.pytest.ini_options]
+testpaths = ["label_shift", "sheet2ink/tests"]
+pythonpath = ["label_shift", "sheet2ink"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["sheet2ink/example"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["B905"]                                             # zip() without strict=
+
+[tool.ruff.lint.isort]
+known-third-party = ["fix_label_shift", "fix_reader_v2_labels", "sheet2ink"]

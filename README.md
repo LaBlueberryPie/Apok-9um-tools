@@ -85,8 +85,9 @@ readers, in which the first row came out at .865:
 | **Argus V3 + Rectina m6, through `sheet2ink`** | 4 | **.894** |
 
 The pair was the best of 37 choices tried on these segments (four readers alone and 33 ways of joining them), so part
-of its small lead over Argus V3 alone is luck; its lead over Reader V3 is there on each of the three. All tables,
-costs and limits are in the [`sheet2ink` README](sheet2ink/README.md).
+of its small lead over Argus V3 alone is luck; its lead over Reader V3 is there on each of the three.
+Two of the three segments are largely the same papyrus, so count them as about two. All tables, costs and limits are
+in the [`sheet2ink` README](sheet2ink/README.md).
 
 ## `label_shift`: how large is the shift, and does it matter?
 
@@ -121,9 +122,14 @@ training test, the programs, and a command that corrects the whole public set of
 
 * `sheet2ink` is for meshes that have no surface volume yet: new ones, corrected ones, or many at once. For a single
   segment that is already published, its surface volume is the smaller download (about 0.4 GB against 1 GB).
+* For a quick look with nothing to install there is [InkTab](https://github.com/pifulicaa/inktab), which reads a mesh in
+  a browser tab, also straight from the compressed scan, with copies of the readers rounded to 8 bits. `sheet2ink` is
+  for the command line and a graphics card: the readers' original weights, Rectina m6 or a reader of your own among
+  them, and the average of several readers and rotations.
 * A reader paints stroke-like marks on blank papyrus, and on the unwritten side of a sheet too. Read both sides
   (`--face both`); if the blank side shows as much as the written one, trust neither.
-* The comparison with labels on a scroll that is new to the readers rests on one scroll, PHerc. 841.
+* The comparison with labels on a scroll that is new to the readers rests on one scroll, PHerc. 841, and on about two
+  separate pieces of it.
 * `label_shift` is for labels carried over in the old way. The organisers' code no longer makes the shift for segments
   resampled since 28 October 2026, and a label that is already right must not be moved.
 
@@ -138,7 +144,8 @@ These tools stand on other people's work:
   [`ruiconte`](https://huggingface.co/ruiconte)'s Argus V3, and [`evilaliv3`](https://huggingface.co/evilaliv3)'s
   Rectina m6;
 * [`reader-v2-labels`](https://huggingface.co/datasets/domenicor046/reader-v2-labels) (MIT), also by `domenicor046`:
-  the open training set that made these measurements possible.
+  the open training set that made these measurements possible. The corrected copy:
+  [`reader-v2-labels-in-place`](https://huggingface.co/datasets/Humbleapplepie/reader-v2-labels-in-place) (MIT).
 
 ## Licence
 

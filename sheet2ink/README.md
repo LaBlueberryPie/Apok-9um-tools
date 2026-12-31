@@ -78,6 +78,9 @@ in place with [`label_shift`](../label_shift).
 | `20260220214732` | .979 | .8739 | .8751 | .530 |
 | `20260221022814` | .981 | .8490 | .8491 | .510 |
 
+The first two segments are largely the same papyrus, traced twice: about nine tenths of either lies on the other. So
+the table holds about two independent pieces, not three.
+
 * **The reader is the organisers'.** Given the same published layers of segment `20260221022814`, `sheet2ink`'s reader
   and `koine_machines.inference.infer` differ by at most 1 grey level of 255 (rounding).
 * **It reads faster.** This is the reading step alone, on the same layers from a local zarr: segment `20260220213127`,
@@ -161,7 +164,7 @@ bash sheet2ink/example.sh --weights "$PWD/argus-v3.pth" "$PWD/rectina-m6.pth" --
 At equal effort the pair gains .024 when the sheet is read once (.889 against .865) and .015 at four rotations (.894
 against .879). Closer tiles hardly help. The four readers alone and all 33 ways of joining them by mean, rank or
 maximum were tried, so this pair's lead over its neighbours is partly luck. Its lead over Reader V3 alone is there on
-each of the three segments. All of this is one scroll.
+each of the three segments, two of which are largely the same papyrus. All of this is one scroll.
 
 ## Limits
 
@@ -173,8 +176,13 @@ each of the three segments. All of this is one scroll.
 * For a single published segment, its surface volume is the smaller download (about 0.4 GB against 1 GB). The gain is
   for meshes that have none: new ones, corrected ones, or many at once (`--whole-shards`).
 * A reader's weights are loaded with PyTorch, which can run code from the file. Use weights from people you trust.
-* Related work: the organisers' package reads scans directly for its 3D models, and other people's viewers stream from
-  the open data. We have not compared speeds with those, and do not claim to be first.
+* Not the first of its kind: [InkTab](https://github.com/pifulicaa/inktab) (MIT) reads a mesh straight from the
+  compressed scan in a browser tab, with nothing to install. It also reads Reader V5, and can average several depths,
+  which helps on a mesh that lies off its sheet; `sheet2ink` does neither. It uses copies of the readers rounded to 8
+  bits, and by its own figures its maps correlate with published ones at .889 to .969 on nine scrolls. `sheet2ink` runs
+  the original weights, takes Rectina m6 and readers of your own in the same format, averages readers and rotations,
+  and runs from the command line. The organisers' package reads scans directly for its 3D models. We have not compared
+  speeds with either.
 
 ## Tests
 

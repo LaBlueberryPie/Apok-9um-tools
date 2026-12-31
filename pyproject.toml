@@ -43,6 +43,7 @@ dependencies = { file = ["sheet2ink/requirements.txt"] }
 [tool.pytest.ini_options]
 testpaths = ["label_shift", "sheet2ink/tests"]
 pythonpath = ["label_shift", "sheet2ink"]
+norecursedirs = ["example", ".*", "build", "dist"]          # sheet2ink/example holds the organisers' code and its tests
 
 [tool.ruff]
 line-length = 120

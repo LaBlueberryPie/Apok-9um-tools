@@ -179,19 +179,19 @@ V3 from them.
 
 * `evilaliv3`, the maker of Rectina, published the shift, its cause, the formula, the check of 58 segments' meshes and
   a first measurement on papyrus in [villa issue 2243](https://github.com/ScrollPrize/villa/issues/2243) on 22
-  October
-  2026. On 28 December they added [corrected labels of 59
-        segments](https://huggingface.co/datasets/evilaliv3/vesuvius-supervised-labels) (CC BY-NC 4.0) and an article
-        that, by its card, measures 87 training segments. We have neither read the article nor compared our labels
-        with theirs.
+  October 2026. On 28 December they added [corrected labels of 59
+  segments](https://huggingface.co/datasets/evilaliv3/vesuvius-supervised-labels) (CC BY-NC 4.0) and an article that,
+  by its card, measures 87 training segments. We have neither read the article nor compared our labels with theirs.
+* `vincentl065` also noted, on the card of their [ink
+  labels](https://huggingface.co/datasets/vincentl065/herculaneum-ink-labels) (CC BY-NC 4.0), that the `reader-v2-labels`
+  of PHerc. 139 lie about 6 to 7 pixels off a map from a finer scan and off Reader V3, on 13 of 14 segments.
 * [OneSheet](https://github.com/praysimanjuntak/onesheet) put 46 training masks back in place, and tested
   `evilaliv3`'s labels by training two released readers a little further: the corrected labels won all 24 comparisons
   in average precision, because the ink then lies in its place; both kinds read worse than the released readers.
 * [ink9um-training](https://github.com/mohamedfreeg/ink9um-training) trained readers on labels as published and as
   corrected and found +.008 and +.006 in average precision, which by its own rule shows no difference.
 * The organisers' `vesuvius.tifxyz_label_transfer` maps labels through the meshes and can measure a constant canvas
-  offset case by case, to be passed on by hand (`--label-canvas-offset`). If you have the meshes of both scans, use
-  it.
+  offset case by case, to be passed on by hand (`--label-canvas-offset`). If you have the meshes of both scans, use it.
 
 ## The files
 
@@ -205,7 +205,7 @@ V3 from them.
 | `ratios.csv` | the canvas ratios of the 66 segments of the public set that carry the shift | |
 
 Tests: `pip install pytest zarr`, then `python -m pytest` in this folder. A label drawn on the finer scan lands on its
-papyrus, one already resized is put right, resizing by shape alone shows the fault, and a made-up set is corrected
-where it should be and nowhere else.
+papyrus, one already resized is put right, resizing by shape alone shows the fault, a made-up set is corrected where it
+should be and nowhere else, and a refused download stops the measurement instead of passing for blank papyrus.
 
 Licence: [MIT](../LICENSE); the pictures of papyrus are [CC BY-NC 4.0](../README.md#licence).

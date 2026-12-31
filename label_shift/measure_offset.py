@@ -14,6 +14,7 @@ import argparse
 import http.client
 import json
 import os
+import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -23,6 +24,7 @@ import numpy as np
 from scipy.ndimage import gaussian_filter
 
 WIN, REACH, DEPTH = 256, 24, 5
+TRIES = 5
 
 
 class Volume:
@@ -42,16 +44,19 @@ class Volume:
         if not self.root.startswith('http'):
             path = os.path.join(self.root, key)
             return open(path, 'rb').read() if os.path.exists(path) else None
-        for _ in range(5):
+        said = ''
+        for t in range(TRIES):
             try:
                 with urllib.request.urlopen(self.root + key, timeout=60) as r:
                     return r.read()
             except urllib.error.HTTPError as e:
-                if e.code in (403, 404):
+                if e.code == 404:                           # a piece that was never written: empty ground
                     return None
-            except (OSError, http.client.HTTPException):   # no connection, or an answer cut off on the way
-                pass
-        raise RuntimeError('not fetched: ' + key)
+                said = f'status {e.code}'
+            except (OSError, http.client.HTTPException) as e:   # no connection, or an answer cut off on the way
+                said = repr(e)
+            time.sleep(2 ** t / 4)
+        raise RuntimeError(f'not fetched after {TRIES} tries: {self.root + key} ({said[:200]})')
 
     def read(self, y0, x0, h, w):
         d, (cz, cy, cx) = self.shape[0], self.chunks

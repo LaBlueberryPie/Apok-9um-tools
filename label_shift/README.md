@@ -65,6 +65,9 @@ python fix_reader_v2_labels.py reader-v2-labels reader-v2-labels-fixed
 
 The second folder has the same layout, so a training configuration picks it up by changing one path.
 
+The result is also ready to download, 47 MB instead of 1.1 GB:
+[`reader-v2-labels-in-place`](https://huggingface.co/datasets/Humbleapplepie/reader-v2-labels-in-place) (MIT).
+
 Checked against labels remade from the organisers' own fine ink maps, one segment per scroll (overlap of the ink,
 Dice; 1 is the same):
 

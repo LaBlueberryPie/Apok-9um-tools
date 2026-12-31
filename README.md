@@ -13,7 +13,7 @@ For the [Vesuvius Challenge](https://scrollprize.org)'s 9 µm scans of the Hercu
 *A piece of papyrus 2.4 cm wide from PHerc. 841, a scroll that none of these readers was trained on. With the same
 reader, `sheet2ink` gives almost the same map as the usual route. The better map at the bottom right comes from two
 other public readers and from averaging four rotations. The piece was chosen because its label shows letters; two more
-are in the [`sheet2ink` README](sheet2ink/README.md).*
+are in the [`sheet2ink` README](sheet2ink/README.md). The label is the organisers' ink map of the finer scan.*
 
 | | the problem | what this does |
 |---|---|---|
@@ -26,7 +26,9 @@ are in the [`sheet2ink` README](sheet2ink/README.md).*
 A **mesh** is the traced surface of one sheet in a scan, saved as a *tifxyz* folder: three TIFF images with the x, y
 and z of a grid of points. A **surface volume** is the scan resampled flat along that surface, some layers deep. A
 **reader** is a neural network that marks the ink in those layers; what it writes is the **ink map**. An **ink label**
-is the reference that readers are trained on and scored against, usually made from a finer scan of the same papyrus.
+is the reference that readers are trained on and scored against, usually made from a finer scan of the same papyrus. On
+these pages it is **the organisers' ink map of the finer scan**, made by a model and not drawn by hand, unless we say
+otherwise.
 
 </details>
 
@@ -73,16 +75,21 @@ correlate at .976 to .981 and score alike against the labels: the mean area unde
 is chance) is .8665 by the usual route and .8669 through `sheet2ink`. On one segment from each of five more scrolls
 (PHerc. 139, 172, 814, 9B and 500P2) the maps correlate at .931 to 1.000.
 
+**Scored against what?** The labels in that comparison are a model's ink map of the 2.4 µm scan; maps of the same kind,
+of other scrolls, were part of what Reader V3 was trained on. The organisers have also published ink labels of these
+three segments, which judge about a tenth of the ground. Against those the usual route scores .868 and `sheet2ink`
+.862, and the readers in the table below keep their order.
+
 **With better readers, a better map.** `--weights` takes one or more of the public readers, and `--rotations 4` reads
 the sheet at 0, 90, 180 and 270 degrees and averages. The same three segments and labels, from a second run of the
 readers, in which the first row came out at .865:
 
-| reader | rotations averaged | AUC |
-|---|---|---|
-| Reader V3 | 1 | .865 |
-| Reader V3 | 4 | .877 |
-| Argus V3, closer tiles | 4 | .891 |
-| **Argus V3 + Rectina m6, through `sheet2ink`** | 4 | **.894** |
+| reader | rotations averaged | AUC, ink map of the finer scan | AUC, organisers' ink labels |
+|---|---|---|---|
+| Reader V3 | 1 | .865 | .858 |
+| Reader V3 | 4 | .877 | .865 |
+| Argus V3, closer tiles | 4 | .891 | .874 |
+| **Argus V3 + Rectina m6, through `sheet2ink`** | 4 | **.894** | **.879** |
 
 The pair was the best of 37 choices tried on these segments (four readers alone and 33 ways of joining them), so part
 of its small lead over Argus V3 alone is luck; its lead over Reader V3 is there on each of the three.
@@ -129,7 +136,8 @@ training test, the programs, and a command that corrects the whole public set of
 * A reader paints stroke-like marks on blank papyrus, and on the unwritten side of a sheet too. Read both sides
   (`--face both`); if the blank side shows as much as the written one, trust neither.
 * The comparison with labels on a scroll that is new to the readers rests on one scroll, PHerc. 841, and on about two
-  separate pieces of it.
+  separate pieces of it. Most of it is agreement with another model's map of a finer scan, not with ink that someone
+  has confirmed.
 * `label_shift` is for labels carried over in the old way. The organisers' code no longer makes the shift for segments
   resampled since 28 October 2026, and a label that is already right must not be moved.
 

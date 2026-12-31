@@ -10,7 +10,7 @@ the reader on them there. No surface volume is written to disk.
 *Three pieces of PHerc. 841, a scroll that none of these readers was trained on: the label, Reader V3 on the published
 surface volume, Reader V3 through `sheet2ink`, and Argus V3 + Rectina m6 through `sheet2ink`, averaged over four
 rotations. What improves in the last column comes from those readers and rotations, not from the route. The pieces
-were chosen because their labels show letters, not at random.*
+were chosen because their labels show letters, not at random. The label is the organisers' ink map of the finer scan.*
 
 **On this page:** [use](#use) · [is it the same map?](#is-it-the-same-map) · [cost](#what-it-costs) ·
 [which settings help](#which-settings-help) · [limits](#limits)
@@ -68,9 +68,15 @@ The readers, all MIT and on Hugging Face: [Reader V3](https://huggingface.co/dom
 
 ## Is it the same map?
 
-The test uses the three public segments of PHerc. 841 that have ink labels. "Usual" is Reader V3 on the organisers'
-published 9 µm surface volumes. Both routes read once, with tiles every 192 pixels, and are scored against labels put
-in place with [`label_shift`](../label_shift).
+The test uses the three public segments of PHerc. 841. "Usual" is Reader V3 on the organisers' published 9 µm surface
+volumes. Both routes read once, with tiles every 192 pixels, and are scored against labels put in place with
+[`label_shift`](../label_shift).
+
+**The labels are a model's.** They are the organisers' ink map of the 2.4 µm scan of the same segments
+(`new_canon_autoresearch_recipe` in the file's name): ink from 128 of 255 up, blank up to 64, the rest not judged. Maps
+of this kind, of other scrolls, were part of what Reader V3 was trained on. So a score here says how well a reader
+finds on the 9 µm scan what another model finds on the finer one.
+
 
 | segment | correlation of the two maps | AUC, usual | AUC, `sheet2ink` | AUC, its back face |
 |---|---|---|---|---|
@@ -80,6 +86,19 @@ in place with [`label_shift`](../label_shift).
 
 The first two segments are largely the same papyrus, traced twice: about nine tenths of either lies on the other. So
 the table holds about two independent pieces, not three.
+
+**Against the organisers' ink labels.** The same segments also have published ink labels (`ink-labels/`, 18 September
+2026; how they were drawn is not stated there). They judge about a tenth of the ground above, with more ink in it (22 to
+33 pixels in 100, against 13 to 16), and say the same as the ink map on 85 to 94 in 100 of the pixels that both judge.
+The same maps of the readers, scored against them:
+
+| segment | AUC, usual | AUC, `sheet2ink` | AUC, its back face |
+|---|---|---|---|
+| `20260220213127` | .915 | .916 | .536 |
+| `20260220214732` | .834 | .824 | .541 |
+| `20260221022814` | .854 | .847 | .550 |
+
+The mean is .868 against .862: here `sheet2ink` is lower by .0055 (95% range -.0124 to .0000).
 
 * **The reader is the organisers'.** Given the same published layers of segment `20260221022814`, `sheet2ink`'s reader
   and `koine_machines.inference.infer` differ by at most 1 grey level of 255 (rounding).
@@ -135,22 +154,23 @@ At full resolution the compressed scan of this scroll is 96 GB.
 
 ## Which settings help
 
-These are means over the same three segments, scored against the labels in their place, with tiles 192 pixels apart
-unless the row says otherwise. All rows but the last were read from the published layers, in a separate run whose maps
-were kept at half size; there Reader V3 read once scores .865, against .8665 in the run above. The last row was scored
-at full size (at half size it is the same).
+These are means over the same three segments, scored against the ink map of the finer scan in its place, with tiles 192
+pixels apart unless the row says otherwise; the last column is scored against the organisers' ink labels. All rows but
+the last were read from the published layers, in a separate run whose maps were kept at half size; there Reader V3 read
+once scores .865, against .8665 in the run above (.858 against .868 on the ink labels). The last row was scored at full
+size (at half size it is the same).
 
-| readers | rotations | AUC | average precision | best F1 |
-|---|---|---|---|---|
-| Reader V3 | 1 | .865 | .682 | .624 |
-| Reader V3 | 4 | .877 | .705 | .638 |
-| Reader V3, tiles every 96 | 4 | .879 | .707 | .639 |
-| Reader V4, tiles every 96 | 4 | .872 | .658 | .603 |
-| Rectina m6, tiles every 96 | 4 | .888 | .717 | .646 |
-| Argus V3, tiles every 96 | 4 | .891 | .726 | .653 |
-| Argus V3 + Rectina m6 (mean) | 1 | .889 | .724 | .654 |
-| **Argus V3 + Rectina m6 (mean), tiles every 96** | 4 | **.894** | **.731** | **.658** |
-| **the same two through `sheet2ink`, tiles every 192** | 4 | **.894** | **.731** | **.659** |
+| readers | rotations | AUC | average precision | best F1 | AUC, ink labels |
+|---|---|---|---|---|---|
+| Reader V3 | 1 | .865 | .682 | .624 | .858 |
+| Reader V3 | 4 | .877 | .705 | .638 | .865 |
+| Reader V3, tiles every 96 | 4 | .879 | .707 | .639 | .865 |
+| Reader V4, tiles every 96 | 4 | .872 | .658 | .603 | .857 |
+| Rectina m6, tiles every 96 | 4 | .888 | .717 | .646 | .877 |
+| Argus V3, tiles every 96 | 4 | .891 | .726 | .653 | .874 |
+| Argus V3 + Rectina m6 (mean) | 1 | .889 | .724 | .654 | .880 |
+| **Argus V3 + Rectina m6 (mean), tiles every 96** | 4 | **.894** | **.731** | **.658** | **.879** |
+| **the same two through `sheet2ink`, tiles every 192** | 4 | **.894** | **.731** | **.659** | **.879** |
 
 The last row is the setting we would use. On the busy RTX 4090 it took about a minute a segment for one face, 45 s of
 it reading (the command below reads both faces):
@@ -162,7 +182,8 @@ bash sheet2ink/example.sh --weights "$PWD/argus-v3.pth" "$PWD/rectina-m6.pth" --
 ```
 
 At equal effort the pair gains .024 when the sheet is read once (.889 against .865) and .015 at four rotations (.894
-against .879). Closer tiles hardly help. The four readers alone and all 33 ways of joining them by mean, rank or
+against .879); against the ink labels, .022 and .014. There four rotations do not help the pair. Closer tiles hardly
+help. The four readers alone and all 33 ways of joining them by mean, rank or
 maximum were tried, so this pair's lead over its neighbours is partly luck. Its lead over Reader V3 alone is there on
 each of the three segments, two of which are largely the same papyrus. All of this is one scroll.
 

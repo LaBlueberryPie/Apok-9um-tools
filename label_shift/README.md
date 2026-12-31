@@ -153,7 +153,8 @@ fit. Neither downloads more than it needs; both are done in about half a minute.
 each): three on the labels as published, three on the same labels moved by the formula. Everything else was the same
 in each pair: initial weights, windows, rotations, noise. They were trained on PHerc. 139, 500P2, 9B and 343P and
 scored on two scrolls they had not seen, against labels placed by the shift measured on the papyrus, not by the
-formula. The criteria were written down before the first reader was trained, and the test was scored once. Two pairs
+formula. Those labels are, like the ones they learned from, the organisers' ink maps of the finer scans, made by a
+model. The criteria were written down before the first reader was trained, and the test was scored once. Two pairs
 were planned; the third was added while the first reader was training, before anything was scored.
 
 | scored on | labels as published, AUC | labels corrected, AUC | difference (95% range) | pairs in favour |
@@ -167,6 +168,9 @@ The gain stays when every reader is first allowed the one shift that suits it be
 only that the map lies better: the reader is better. The gain is small, and these readers were trained briefly: Reader
 V3 itself reaches .853 on the same windows of PHerc. 841. How much a reader trained for as long as Reader V3 would
 gain was not measured.
+
+The organisers have also published ink labels of PHerc. 841. They judge ground in only 19 of the 128 windows, and there
+the difference is +.009 with a range of -.015 to +.031, two pairs of three in favour: too little to settle it.
 
 **For a reader that is already good, no.** Reader V3 itself, fine-tuned for 8,000 steps, read PHerc. 841 slightly
 worse on the corrected labels than on the published ones (two copies each: AUC .8714 against .8737; -.002, range -.004
